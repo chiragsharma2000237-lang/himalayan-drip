@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Himalayan Drip</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h2>Himalayan Drip</h2>
+<nav>
+<a href="login.html">Customer Login</a>
+<a href="admin.html">Admin</a>
+</nav>
+</header>
+
+<h2 style="text-align:center">Men Collection</h2>
+
+<div class="products">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1520975916090-3105956dac38">
+<h3>Mountain Hoodie</h3>
+<p>₹1499</p>
+<button onclick="orderProduct('Mountain Hoodie')">Order</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c">
+<h3>Street T Shirt</h3>
+<p>₹799</p>
+<button onclick="orderProduct('Street T Shirt')">Order</button>
+</div>
+
+</div>
+
+<h2 style="text-align:center">Place Order</h2>
+
+<form id="orderForm">
+<input type="text" id="name" placeholder="Customer Name" required>
+<input type="text" id="product" placeholder="Product" required>
+<input type="text" id="phone" placeholder="Phone" required>
+<input type="text" id="address" placeholder="Address" required>
+<button type="submit">Place Order</button>
+</form>
+
+<script src="script.js"></script>
+
+</body>
+</html>
